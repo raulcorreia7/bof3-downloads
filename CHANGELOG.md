@@ -4,7 +4,7 @@
 
 ### Classic
 
-- First stable release: desktop archives for Linux x64 and ARM64, macOS 15+ on Intel and Apple Silicon, and Windows x64. Built from [Classic `1c2715d`](https://github.com/raulcorreia7/bof3-classic/tree/v0.1.0) with bumped pins (decomp `2d653ef`, SDL 3.4.22, minicoro `02dad0f`; PsyZ unchanged at its newest revision). The binary reports version `0.1.0`.
+- First stable release: desktop archives for Linux x64 and ARM64, macOS 15+ on Intel and Apple Silicon, and Windows x64. Built from [Classic `1c2715d`](https://github.com/raulcorreia7/bof3-classic/tree/1c2715d9852eb8a3f8a127200c9740b5f9cec7d9) with bumped pins (decomp `2d653ef`, SDL 3.4.22, minicoro `02dad0f`; PsyZ unchanged at its newest revision). The binary reports version `0.1.0`.
 - Includes every 0.1.0-rc.2 Classic change below. This release has no Android APK; Enhanced stays on 0.1.0-rc.2.
 
 ## 0.1.0-rc.2 · 2026-12-13
