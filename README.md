@@ -11,18 +11,20 @@ music, movies or saves. Breath of Fire III belongs to Capcom.
 | --- | --- | --- |
 | Picture | Original 4:3 presentation | Presets, widescreen, sharpening and optional motion smoothing |
 | Setup | Keyboard or gamepad, memory cards | In-game settings, control remapping and quality-of-life options |
-| Graphics | Vulkan with experimental software fallback in RC2 | Vulkan required |
+| Graphics | Vulkan with experimental software fallback in 0.1.0 | Vulkan required |
 | Mods | Base game | Optional PK4 packs, scripts and overlay translations |
 
-### RC2 availability
+### 0.1.0 availability
 
 | System | Classic | Enhanced |
 | --- | --- | --- |
-| Linux x64 | Desktop | Desktop |
-| Windows x64 | Desktop | Desktop |
+| Linux x64 | Desktop | Desktop (0.1.0-rc.2) |
+| Windows x64 | Desktop | Desktop (0.1.0-rc.2) |
 | Linux ARM64 | Desktop | — |
 | macOS 15+ on Apple Silicon or Intel | Desktop | — |
-| Android 7+ ARM64 with Vulkan | Test APK | Test APK |
+| Android 7+ ARM64 with Vulkan | — | Test APK (0.1.0-rc.2) |
+
+The 0.1.0 release is Classic-only and contains desktop binaries only. Enhanced remains at 0.1.0-rc.2.
 
 Classic's macOS archives contain command-line builds without Developer ID notarization. Choose `macos-arm64` for Apple Silicon
 or `macos-x64` for Intel. Hardware playtesting is still in progress.
