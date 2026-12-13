@@ -1,5 +1,35 @@
 # Changelog
 
+## 0.1.0-rc.2 · 2026-12-13
+
+### Both editions
+
+- Shortened the silent loading pause between the logo and intro. For the original desktop timing, set `BOF3_RETAIL_TITLE_TIMING=1` in Classic or turn off Faster Title Load in Enhanced.
+- Fixed a crash when the camp diary fills the entire memory-card title field.
+- Fixed a Windows crash when the background logger shut down.
+
+### Classic
+
+- Adds Linux ARM64 and macOS 15+ for Intel and Apple Silicon alongside Linux x64 and Windows x64.
+- Desktop tries Vulkan first, then an experimental software renderer if Vulkan cannot start. Select `BOF3_RENDERER=software` to force CPU drawing. Interlace, shading and timing can differ from the console.
+- Desktop sources and build checks are in [Classic](https://github.com/raulcorreia7/bof3-classic/tree/v0.1.0-rc.2).
+
+### Enhanced
+
+- Linux x64 and Windows x64 add **Game → Mod Store**. Refresh the official catalog or configure up to four trusted HTTPS stores. Confirm downloads and enable each pack separately. Manual offline installation remains available.
+- **Game → Language** switches 337 menu strings offline. Choose English, European or Brazilian Portuguese, Spanish, French, German, Italian, Polish, Russian, Japanese, Korean, Simplified Chinese or Traditional Chinese. Some actions, diagnostics and mod descriptions remain in English. Original game dialogue is unchanged.
+- Under **Game → Game Fixes**, opt in to corrected desert notes or preserve gear when cancelling a queued battle item after changing equipment. Under **Game → Gameplay**, choose original rolls or PCG Mix. Save states remember the roll mode.
+- Set Controller Vibration above zero for party damage feedback. Use the wheel to adjust radial settings or return to center to cancel. Confirmation prompts reflect the available actions.
+- Reduced repeated archive reads, file seeks and the CPU cost of snapshot checksums. The desktop store uses libcurl. Linux needs libcurl 7.85 or newer. Windows includes it.
+- Manual save states warn when a companion pack list belongs to another snapshot. Empty mod lists show only the Back hint.
+- The included guides separate playing, creating a first PK4, translating menus and scripting events.
+
+### Compatibility
+
+- Both Android ARM64 test APKs require API 24+ and Vulkan. Test signatures change across builds. Back up saves before uninstalling. These apps use the Android integration path without the desktop store or CPU renderer.
+- Enhanced desktop needs Vulkan. Linux x64 targets baseline CPU instructions and glibc 2.38+. Windows Enhanced was tested under Wine. Classic's hosted builds check startup and packaging. Physical hardware and full campaign validation remain open.
+- Only menu languages are included with Enhanced. Bring your own US disc and install any gameplay or graphics packs separately. RetroAchievements remains an offline probe. Use 4:3 if a wide scene exposes map edges.
+
 ## 0.1.0-rc.1 · 2026-12-13
 
 ### Classic
