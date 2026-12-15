@@ -1,94 +1,46 @@
-# Breath of Fire III | Native downloads
+# Breath of Fire III — Native Downloads
 
-[**Download a build**](https://github.com/raulcorreia7/bof3-downloads/releases) · [What's new](CHANGELOG.md) · [Optional mods](https://github.com/raulcorreia7/bof3-mods) · [Classic source](https://github.com/raulcorreia7/bof3-classic)
+Bring your own US PlayStation disc image (`SLUS-00422`). This unofficial fan project ships no disc data, music, movies, or saves. *Breath of Fire III* is a trademark of Capcom.
 
-Bring your own US PlayStation disc image (`SLUS-00422`). This unofficial fan project ships no disc,
-music, movies or saves. Breath of Fire III belongs to Capcom.
+## Latest Releases
 
-## Pick an edition
-
-| | Classic | Enhanced |
+| Project | Latest Release | Description |
 | --- | --- | --- |
-| Picture | Original 4:3 presentation | Presets, widescreen, sharpening and optional motion smoothing |
-| Setup | Keyboard or gamepad, memory cards | In-game settings, control remapping and quality-of-life options |
-| Graphics | Vulkan with experimental software fallback in 0.1.0 | Vulkan required |
-| Mods | Base game | Optional PK4 packs, scripts and overlay translations |
+| **Enhanced** | [v0.2.0](https://github.com/raulcorreia7/bof3-enhanced/releases/latest) | Native port with in-game overlay, widescreen, high-res rendering, QoL/cheats, Luau mods, 13 menu languages, and optional lighting/filters |
+| **Classic** | [v0.2.0](https://github.com/raulcorreia7/bof3-classic/releases/latest) | Minimal 1:1 faithful PlayStation port with Vulkan and SIMD software rendering |
+| **Mods** | [v0.2.0](https://github.com/raulcorreia7/bof3-mods/releases/latest) | Optional `.pk4` packs (Luau gameplay mods, overlay themes, and standalone languages) for Enhanced |
+| **Save Editor & CLI** | [v1.1.0](https://github.com/raulcorreia7/bof3-tools/releases/latest) | Memory card save editor (`bof3-edit`) and disc/archive CLI (`bof3`) |
+| **Music Player** | [v0.1.5](https://github.com/raulcorreia7/bof3-player/releases/latest) | CLI, terminal (`bof3player-tui`), and desktop (`bof3player-gui`) audio player |
+| **Decompilation** | [v0.2.0](https://github.com/raulcorreia7/bof3-decomp/releases/latest) | Matching C source code (`SLUS-00422`) |
 
-### 0.1.0 availability
+## Quick Start
 
-| System | Classic | Enhanced |
+### Linux x64 (glibc >= 2.31 / Steam Deck / SteamOS)
+
+1. Download the `.tar.gz` archive for **Enhanced** or **Classic** from its release page and verify `SHA256SUMS`.
+2. Extract the archive and keep `game.so` (and `game_widescreen.so` / `languages/` for Enhanced) beside the executable.
+3. Run `./bof3-enhanced /path/to/SLUS-00422.cue` (or `./bof3-classic /path/to/SLUS-00422.cue`).
+
+### Windows (x64 / x86)
+
+1. Download the `.zip` archive (`windows-x64.zip` or `windows-x86.zip`) and verify `SHA256SUMS`.
+2. Extract all files to a folder (static MSVC runtime — no extra VC++ redistributable required).
+3. Launch `bof3-enhanced.exe` or `bof3-classic.exe` and point it at your US `.cue` / `.bin` disc image (or extracted disc folder).
+
+## Classic vs. Enhanced
+
+| Feature | Classic | Enhanced |
 | --- | --- | --- |
-| Linux x64 | Desktop | Desktop (0.1.0-rc.2) |
-| Windows x64 | Desktop | Desktop (0.1.0-rc.2) |
-| Linux ARM64 | Desktop | — |
-| macOS 15+ on Apple Silicon or Intel | Desktop | — |
-| Android 7+ ARM64 with Vulkan | — | Test APK (0.1.0-rc.2) |
+| Presentation | Original 4:3 PS1 rendering | Auto monitor-native resolution, widescreen, shaders, optional FSR1 & Radiance Cascades GI |
+| Renderer | Vulkan + SIMD software fallback | Vulkan + SIMD software fallback |
+| In-game UI | Minimal config file | Full overlay menu, search, remapping, save states, rewind, QoL & cheats |
+| Mods & Languages | None (1:1 faithful) | Bundled `languages.pk4` (13 languages) + optional `.pk4` packs & Luau v1 scripts |
 
-The 0.1.0 release is Classic-only and contains desktop binaries only. Enhanced remains at 0.1.0-rc.2.
+## Source & License
 
-Classic's macOS archives contain command-line builds without Developer ID notarization. Choose `macos-arm64` for Apple Silicon
-or `macos-x64` for Intel. Hardware playtesting is still in progress.
-
-## Start playing
-
-1. On the [Releases page](https://github.com/raulcorreia7/bof3-downloads/releases), expand **Assets** and choose the archive for your edition, system and processor. The automatic source archives here contain release notes and guides.
-2. Extract into a fresh folder. Keep your CUE file together with both BIN tracks. Back up existing memory cards before testing a new version.
-3. Launch Enhanced and drop the CUE into the disc prompt. For Classic, pass the path on the command line or put a single CUE with its tracks next to the executable.
-
-<details>
-<summary>Launch examples for desktop</summary>
-
-From the extracted folder, substitute the actual path to your CUE. Choose one line.
-
-**Linux or macOS**, where available
-
-```sh
-./bof3-classic "/games/BOF3/game.cue"
-./bof3-enhanced "/games/BOF3/game.cue"
-```
-
-**Windows PowerShell**
-
-```powershell
-.\bof3-classic.exe "D:\Games\BOF3\game.cue"
-.\bof3-enhanced.exe "D:\Games\BOF3\game.cue"
-```
-
-</details>
-
-## Controls and settings
-
-| In Classic | Keyboard |
-| --- | --- |
-| Move | Arrow keys |
-| Cross, Circle, Square, Triangle | Z, X, A, S |
-| L1, R1, L2, R2 | Q, W, 1, 2 |
-| Start, Select | Enter, Backspace |
-| Fullscreen, quit | F11, Escape |
-
-In Enhanced, choose **Settings** on the title screen, press **Escape** during play, or click both controller sticks together. Move with the arrows or D-pad. Press **Enter** to select and **Escape** to go back.
-
-- **Game → Language** follows the system by default. Switch any time. Keep `languages/` beside Enhanced. These menus work offline.
-- **Game → Game Fixes** offers two optional changes for desert directions and gear lost on battle cancellation. Both start off.
-- **Controls → Controller Vibration** adds a pulse when the party loses HP during battle. Increase the strength from zero to try it.
-- **Display → Look Preset** offers Vanilla, Vanilla+, Enhanced and Steam Deck. Return to 4:3 if a wide camera reveals map edges.
-- **Game → Message Speed** changes how quickly dialogue appears.
-- **Game → Mod Store** in RC2 downloads [optional packs](https://github.com/raulcorreia7/bof3-mods). Open **Game → Mods** to enable them. Keep modded saves separate.
-- Read the included guide for save folders, controller bindings and recovery steps. Set `BOF3_SAVE_DIR` to choose a different save folder.
-
-## Troubleshooting
-
-| Symptom | First check |
-| --- | --- |
-| Linux reports a CPU ISA error | Extract the current x64 build into a fresh folder. Older previews required newer CPU instructions. The x64 Linux releases target baseline x86-64 and glibc 2.38 or newer. |
-| Graphics fail at startup | Update the Vulkan driver. In Classic RC2, try `BOF3_RENDERER=software`. The [Classic guide](https://github.com/raulcorreia7/bof3-classic#choose-a-renderer) includes examples. |
-| Mod Store cannot refresh | Check your connection. Linux Enhanced needs libcurl 7.85+ with HTTPS support. You can also install trusted PK4s manually. |
-| A save reports a different mod list | Keep its matching `.mods` file with it. Restore the original selection before continuing. |
-
-### Android test builds
-
-The release includes separate ARM64 test APKs for Android 7 (API 24) or newer with Vulkan. Select the local folder containing the verified CUE and both tracks. Each edition imports its own copy. The desktop store and Classic software fallback are unavailable on Android. These builds use temporary signing keys. Back up first. Uninstalling to switch keys deletes private saves and imported data.
-
-### Verify downloads
-
-Download `SHA256SUMS.txt` from the same release. On Linux, run `sha256sum -c SHA256SUMS.txt --ignore-missing`. On macOS, run `shasum -a 256` with the filename. On Windows, use `Get-FileHash -Algorithm SHA256` with the filename. Compare the digest with the matching line in the file. Keep notices with the binaries.
+- [bof3-enhanced](https://github.com/raulcorreia7/bof3-enhanced)
+- [bof3-classic](https://github.com/raulcorreia7/bof3-classic)
+- [bof3-decomp](https://github.com/raulcorreia7/bof3-decomp)
+- [bof3-tools](https://github.com/raulcorreia7/bof3-tools)
+- [bof3-player](https://github.com/raulcorreia7/bof3-player)
+- [bof3-mods](https://github.com/raulcorreia7/bof3-mods)
