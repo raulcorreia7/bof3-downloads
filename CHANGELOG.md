@@ -1,5 +1,27 @@
 # Changelog
 
+## 0.2.0 · 2026-12-20
+
+### Releases
+
+- Enhanced [v0.6.0](https://github.com/raulcorreia7/bof3-enhanced/releases/tag/v0.6.0): canonical
+  schema v2 settings, look and atmosphere presets, frame-limit pacing, selectable 4× texture
+  packs, MMPX-only upscaling, haptics and async SPU worker.
+- Classic [v0.4.3](https://github.com/raulcorreia7/bof3-classic/releases/tag/v0.4.3): GCC release
+  builds keep decompiled overlay array-bounds diagnostics as warnings.
+- Mod Packs [v0.3.0](https://github.com/raulcorreia7/bof3-mods/releases/tag/v0.3.0): nine script
+  packs, the 4× texture pack builder, canonical remaster profiles, theme and language bundles.
+- Tools [v1.3.0](https://github.com/raulcorreia7/bof3-tools/releases/tag/v1.3.0) updates the shared
+  player dependencies to 0.1.6.
+- Music Player [v0.1.6](https://github.com/raulcorreia7/bof3-player/releases/tag/v0.1.6): CI and
+  documentation updates with no player or library behavior changes.
+
+### Compatibility
+
+- Current desktop releases cover Linux x64/arm64, macOS x64/arm64 and Windows x64. The release
+  workflows do not publish Android APKs; the old Android download instructions were removed.
+- Decompilation is source-only and has no tagged GitHub release.
+
 ## 0.1.0 · 2026-12-13
 
 ### Classic
