@@ -48,6 +48,8 @@ Release builds do not include save states, rewind, suspend or crash backup; use 
 
 ## Source & License
 
+All first-party source and documentation use the MIT + NO CLAUDE License (MITNC-1.0); see [LICENSE](LICENSE).
+
 - [bof3-enhanced](https://github.com/raulcorreia7/bof3-enhanced)
 - [bof3-classic](https://github.com/raulcorreia7/bof3-classic)
 - [bof3-decomp](https://github.com/raulcorreia7/bof3-decomp)
