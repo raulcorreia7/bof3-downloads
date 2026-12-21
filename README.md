@@ -54,3 +54,5 @@ Release builds do not include save states, rewind, suspend or crash backup; use 
 - [bof3-tools](https://github.com/raulcorreia7/bof3-tools)
 - [bof3-player](https://github.com/raulcorreia7/bof3-player)
 - [bof3-mods](https://github.com/raulcorreia7/bof3-mods)
+
+[Contributor workflow and engineering rules](CONTRIBUTING.md) · [Agent guide](AGENTS.md)
