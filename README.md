@@ -13,6 +13,9 @@ Bring your own US PlayStation disc image (`SLUS-00422`). This unofficial fan pro
 | **Music Player** | [v0.1.6](https://github.com/raulcorreia7/bof3-player/releases/latest) | CLI, terminal (`bof3player-tui`), and desktop (`bof3player-gui`) audio player |
 | **Decompilation** | [Source](https://github.com/raulcorreia7/bof3-decomp) | Matching C source code (`SLUS-00422`); build from source |
 
+This repository is the downloads and links hub. Each product repository owns its binaries and
+release notes; older binary releases on this repository are kept as historical downloads.
+
 ## Quick Start
 
 ### Linux (x64 / arm64, Steam Deck / SteamOS)
