@@ -22,8 +22,10 @@ repository's historical releases.
     player dependencies to 0.1.6.
   - Music Player [v0.1.6](https://github.com/raulcorreia7/bof3-player/releases/tag/v0.1.6): CI and
     documentation updates with no player or library behavior changes.
-- Current desktop releases cover Linux x64/arm64, macOS x64/arm64 and Windows x64. The release
-  workflows do not publish Android APKs; the old Android download instructions were removed.
+- Rewrote `README.md` around a three-step quick start and `releases/latest` links, so it no longer
+  needs a version bump for every release. It now covers Linux x64, Windows x64, macOS Apple
+  Silicon and Android arm64-v8a for Enhanced and Classic, and adds the Mod packs, Mod releases,
+  Tools, Music Player, OpenBOF3, Wiki and Status projects.
 - Decompilation is source-only and has no tagged GitHub release.
 
 ## [0.1.0] - 2026-12-13
