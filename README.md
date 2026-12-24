@@ -1,60 +1,67 @@
-# Breath of Fire III — Native Downloads
+# Breath of Fire III downloads
 
-Bring your own US PlayStation disc image (`SLUS-00422`). This unofficial fan project ships no disc data, music, movies, or saves. *Breath of Fire III* is a trademark of Capcom.
+Native PC and Android ports of *Breath of Fire III*, plus the tools and mod packs around them. You
+need your own US PlayStation disc image (`SLUS-00422`). This unofficial fan project ships no disc
+data, music, movies, or saves. *Breath of Fire* is a trademark of Capcom.
+
+## Quick start
+
+1. Download **Enhanced** (recommended) or **Classic** for your system from the table below.
+2. Extract the archive and start `bof3-launcher` (Enhanced) or `bof3-classic` (Classic). Point it at
+   your disc: a `.cue` sheet with its `.bin` tracks, a single `.bin` or `.iso`, or a folder
+   extracted from the disc.
+3. Play.
 
 ## Pick an edition
 
-| Project | Latest Release | Description |
-| --- | --- | --- |
-| **Enhanced** | [v0.6.0](https://github.com/raulcorreia7/bof3-enhanced/releases/latest) | Native port (Linux x64/arm64, macOS x64/arm64, Windows x64) with in-game overlay, widescreen, high-res rendering, QoL/cheats, built-in GitHub Mod Store, Luau mods, optional 13-language pack from the Mods release, and optional lighting/filters |
-| **Classic** | [v0.4.3](https://github.com/raulcorreia7/bof3-classic/releases/latest) | Minimal 1:1 faithful PlayStation port (Linux x64/arm64, macOS x64/arm64, Windows x64) with Vulkan and SIMD software rendering |
-| **Mods** | [v0.3.0](https://github.com/raulcorreia7/bof3-mods/releases/latest) | Optional `.pk4` packs (nine Luau script packs, theme and language bundles, and the Remaster kit) for Enhanced |
-| **Save Editor & CLI** | [v1.3.0](https://github.com/raulcorreia7/bof3-tools/releases/latest) | Memory card save editor (`bof3-edit`) and disc/archive CLI (`bof3`) |
-| **Music Player** | [v0.1.6](https://github.com/raulcorreia7/bof3-player/releases/latest) | CLI, terminal (`bof3player-tui`), and desktop (`bof3player-gui`) audio player |
-| **Decompilation** | [Source](https://github.com/raulcorreia7/bof3-decomp) | Matching C source code (`SLUS-00422`); build from source |
+| Edition      | What you get                                                                                          | Platforms                                                | Download                                                              |
+| ------------ | ----------------------------------------------------------------------------------------------------- | -------------------------------------------------------- | --------------------------------------------------------------------- |
+| **Enhanced** | Widescreen, sharper rendering, a settings overlay, quality-of-life options, a mod store, 13 menu languages | Linux x64, Windows x64, macOS Apple Silicon, Android arm64-v8a | [Latest release](https://github.com/raulcorreia7/bof3-enhanced/releases/latest) |
+| **Classic**  | A faithful 1:1 port with the original 4:3 picture and rules                                           | Linux x64, Windows x64, macOS Apple Silicon, Android arm64-v8a | [Latest release](https://github.com/raulcorreia7/bof3-classic/releases/latest)  |
 
-This repository is the downloads and links hub. Each product repository owns its binaries and
-release notes; older binary releases on this repository are kept as historical downloads.
+Every release lists its archives, a `SHA256SUMS.txt` file and the changes since the last version.
+Check a download with `sha256sum --check --ignore-missing SHA256SUMS.txt`.
 
-## Quick Start
+- **Linux and Steam Deck:** extract the `.tar.gz` and keep `game.so` beside the executable.
+- **Windows:** extract the whole `.zip` into one folder. No extra runtime install is needed.
+- **macOS:** extract the `.tar.gz` and start the launcher or executable from the folder.
+- **Android:** install the `*-arm64-v8a-test.apk`. It is signed with a test key, so it installs
+  directly. The `-unsigned.apk` is for people who sign their own builds. Back up your saves before
+  uninstalling.
 
-### Linux (x64 / arm64, Steam Deck / SteamOS)
+## Classic or Enhanced
 
-1. Download the `.tar.gz` archive for **Enhanced** or **Classic** from its release page (`bof3-enhanced-<version>-linux-x64.tar.gz`, `bof3-enhanced-<version>-linux-arm64.tar.gz`, or the matching `bof3-classic-...` archive) and verify `SHA256SUMS.txt`.
-2. Extract the archive and keep `game.so` beside the executable.
-3. Run `./bof3-enhanced /path/to/SLUS-00422.cue` (or `./bof3-classic /path/to/SLUS-00422.cue`).
+| Feature       | Classic                            | Enhanced                                                                       |
+| ------------- | ---------------------------------- | ------------------------------------------------------------------------------ |
+| Picture       | Original 4:3 PlayStation rendering | Monitor-native resolution, widescreen, filters and optional lighting           |
+| Settings      | Minimal config file                | Full in-game overlay with search, button remapping and quality-of-life options |
+| Mods          | None                               | `.pk4` packs, Luau scripts and a built-in mod store                            |
+| Menu language | English                            | 13 languages, selectable in the overlay                                        |
 
-### Windows (x64)
+Release builds leave out save states, rewind, suspend and crash backup. Use memory cards to keep
+your progress.
 
-1. Download the `.zip` archive (`bof3-enhanced-<version>-windows-x64.zip` or `bof3-classic-<version>-windows-x64.zip`) and verify `SHA256SUMS.txt`.
-2. Extract all files to a folder (the C/C++ runtime is linked statically; no extra runtime install is required).
-3. Launch `bof3-enhanced.exe` or `bof3-classic.exe` and point it at your US `.cue` / `.bin` disc image (or extracted disc folder).
+## More from the project
 
-### macOS (Apple Silicon / Intel)
+| Project                                                      | What it does                                                            | Download                                                                             |
+| ------------------------------------------------------------ | ----------------------------------------------------------------------- | ------------------------------------------------------------------------------------ |
+| [Mod packs](https://github.com/raulcorreia7/bof3-modpacks)   | Menu languages, brightmaps and the widescreen HUD for Enhanced          | [Latest release](https://github.com/raulcorreia7/bof3-modpacks/releases/latest)      |
+| [Mod releases](https://github.com/raulcorreia7/bof3-mods)    | The catalog behind Enhanced's mod store, with script packs              | [Latest release](https://github.com/raulcorreia7/bof3-mods/releases/latest)          |
+| [Tools](https://github.com/raulcorreia7/bof3-tools)          | Memory card save editor (`bof3-edit`) and disc and archive CLI (`bof3`) | [Latest release](https://github.com/raulcorreia7/bof3-tools/releases/latest)         |
+| [Music Player](https://github.com/raulcorreia7/bof3-player)  | Play and export the game's music from your own disc                     | [Latest release](https://github.com/raulcorreia7/bof3-player/releases/latest)        |
+| [OpenBOF3](https://github.com/raulcorreia7/openbof3)         | An early clean-room engine rewrite (Linux x64 build)                    | [Latest release](https://github.com/raulcorreia7/openbof3/releases/latest)           |
+| [Decompilation](https://github.com/raulcorreia7/bof3-decomp) | Matching C source for the retail game                                   | Source only                                                                          |
+| [Wiki](https://raulcorreia7.github.io/bof3-wiki/)            | File formats, guides and specifications                                 | [Read online](https://raulcorreia7.github.io/bof3-wiki/)                             |
+| [Status](https://raulcorreia7.github.io/bof3-status/)        | Live decompilation progress                                             | [Read online](https://raulcorreia7.github.io/bof3-status/)                           |
 
-1. Download `bof3-enhanced-<version>-macos-arm64.tar.gz` or `bof3-enhanced-<version>-macos-x64.tar.gz` (or the matching `bof3-classic-...` archive) and verify `SHA256SUMS.txt`.
-2. Extract the archive and run `./bof3-classic` or `./bof3-enhanced` with `/path/to/SLUS-00422.cue` as the argument.
+Tools and Music Player ship for Linux x64, Windows x64 and macOS Apple Silicon.
 
-## Classic vs. Enhanced
+This repository is the downloads and links hub. Each project repository owns its binaries and
+release notes. Older binary releases here are kept as historical downloads.
 
-| Feature | Classic | Enhanced |
-| --- | --- | --- |
-| Presentation | Original 4:3 PS1 rendering | Auto monitor-native resolution, widescreen, shaders, optional FSR1 & Radiance Cascades GI |
-| Renderer | Vulkan + SIMD software fallback | Vulkan + SIMD software fallback |
-| In-game UI | Minimal config file | Full overlay menu, search, remapping, QoL & cheats |
-| Mods & Languages | None (1:1 faithful) | Optional `.pk4` packs & Luau v1 scripts; optional 13-language pack from the Mods release (older 397-string menu catalog; new 0.6 settings may fall back to English) |
+## License
 
-Release builds do not include save states, rewind, suspend or crash backup; use memory cards to keep progress.
-
-## Source & License
-
-All first-party source and documentation use the MIT + NO CLAUDE License (MITNC-1.0); see [LICENSE](LICENSE).
-
-- [bof3-enhanced](https://github.com/raulcorreia7/bof3-enhanced)
-- [bof3-classic](https://github.com/raulcorreia7/bof3-classic)
-- [bof3-decomp](https://github.com/raulcorreia7/bof3-decomp)
-- [bof3-tools](https://github.com/raulcorreia7/bof3-tools)
-- [bof3-player](https://github.com/raulcorreia7/bof3-player)
-- [bof3-mods](https://github.com/raulcorreia7/bof3-mods)
+All first-party source and documentation use the MIT + NO CLAUDE License (MITNC-1.0); see
+[LICENSE](LICENSE).
 
 [Contributor workflow and engineering rules](CONTRIBUTING.md) · [Agent guide](AGENTS.md)
