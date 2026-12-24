@@ -61,7 +61,7 @@ release notes. Older binary releases here are kept as historical downloads.
 
 ## License
 
-All first-party source and documentation use the MIT + NO CLAUDE License (MITNC-1.0); see
+All first-party source and documentation use CC0-1.0; see
 [LICENSE](LICENSE).
 
 [Contributor workflow and engineering rules](CONTRIBUTING.md) · [Agent guide](AGENTS.md)
