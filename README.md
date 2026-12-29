@@ -49,8 +49,9 @@ your progress.
 | [Mod releases](https://github.com/raulcorreia7/bof3-mods)    | The catalog behind Enhanced's mod store, with script packs              | [Latest release](https://github.com/raulcorreia7/bof3-mods/releases/latest)          |
 | [Tools](https://github.com/raulcorreia7/bof3-tools)          | Memory card save editor (`bof3-edit`) and disc and archive CLI (`bof3`) | [Latest release](https://github.com/raulcorreia7/bof3-tools/releases/latest)         |
 | [Music Player](https://github.com/raulcorreia7/bof3-player)  | Play and export the game's music from your own disc                     | [Latest release](https://github.com/raulcorreia7/bof3-player/releases/latest)        |
-| [OpenBOF3](https://github.com/raulcorreia7/openbof3)         | An early clean-room engine rewrite (Linux x64 build)                    | [Latest release](https://github.com/raulcorreia7/openbof3/releases/latest)           |
+| [OpenBOF3](https://github.com/raulcorreia7/openbof3)         | Clean-room C++23 engine refactor (`v1.2.0`, Linux x64 build)            | [Latest release](https://github.com/raulcorreia7/openbof3/releases/latest)           |
 | [Decompilation](https://github.com/raulcorreia7/bof3-decomp) | Matching C source for the retail game                                   | Source only                                                                          |
+| [Previews](https://raulcorreia7.github.io/bof3-previews/)    | Interactive before/after remastering previews                           | [View online](https://raulcorreia7.github.io/bof3-previews/)                         |
 | [Wiki](https://raulcorreia7.github.io/bof3-wiki/)            | File formats, guides and specifications                                 | [Read online](https://raulcorreia7.github.io/bof3-wiki/)                             |
 | [Status](https://raulcorreia7.github.io/bof3-status/)        | Live decompilation progress                                             | [Read online](https://raulcorreia7.github.io/bof3-status/)                           |
 
