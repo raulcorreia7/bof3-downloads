@@ -63,8 +63,7 @@
 - Shift left with the narrowest local gate: review changed links and run
   `lychee --no-progress README.md CONTRIBUTING.md AGENTS.md` when `lychee` is installed;
   keep CI and `CONTRIBUTING.md` aligned with this links-only check.
-- Group related edits into one consolidated pull request. Route visual, UI, and
-  adversarial QA through Astra.
+- Group related edits into one consolidated pull request. Use independent visual and adversarial QA.
 - Public privacy boundary: never commit or name game data, retail assets, local
   filesystem paths, home directories, retail disc paths, or private repositories and
   runner names.
