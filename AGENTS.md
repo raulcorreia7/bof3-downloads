@@ -25,6 +25,7 @@
   notes, or compatibility pages; leave zero debt, slop, or duplication in touched areas.
 - Keep docs and data boundaries explicit: release links belong in `README.md`,
   historical changes in `CHANGELOG.md`, and contribution rules in `CONTRIBUTING.md`.
+  Keep each page single-responsibility and data-driven with privacy-safe links.
 - Prefer shallow interfaces over deep implementations in any helper or check. Keep
   functions cohesive and small, target CCN `<= 15`, and never exceed 25.
 - Ablate aggressively: delete dead files, redundant scripts or wrappers, duplicate link
@@ -48,9 +49,9 @@
 - In `bof3-previews`, run `make preview` for the local gallery and
   `make preview-pr PR=<N>` to inspect a pull request bundle. Link the live track and
   reproduction steps instead of copying preview media here.
-- Preview MP4s are 6-12 second full-arc clips: Before lead-in, During effect and impact,
-  then After with reaction and settle, `<= 8 MB`, `+faststart` H.264/AAC with real
-  `--audio-out` audio.
+- Preview MP4s are 6-12 second full-arc clips at `>= 1280x720`: Before lead-in, During
+  effect and impact, then After with reaction and settle, `<= 8 MB`, `+faststart`
+  H.264/AAC with real `--audio-out` audio.
 - Keep retail game data, local paths, and private repository or runner names out of
   pages and previews.
 
