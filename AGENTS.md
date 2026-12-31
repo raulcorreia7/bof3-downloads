@@ -21,3 +21,5 @@ notes; older binary releases here are historical. Work in a topic branch and wor
 - **Prose and commit hygiene:** Omit AI co-author trailers, em dashes, en dashes, and spaced double
   hyphens; use sentence-case headings, present tense, and one fact per home. Follow
   [CONTRIBUTING.md](CONTRIBUTING.md).
+- **Checks:** This repository is links-only with no build or lockfile. Review changed links and
+  run `lychee --no-progress README.md CONTRIBUTING.md AGENTS.md` when the tool is installed.

@@ -23,3 +23,9 @@ release notes, and assets; older releases here are historical downloads.
 - Prefer small reusable tables/blocks over repeated prose; remove stale or duplicate links.
 - Validate links, formatting, and historical notes before reporting done; never commit game
   data, binaries, local paths, or build output.
+
+## Checks
+
+This is a links-only repository with no build, no lockfile, and no files outside the clone. Review
+changed links and keep prose in present tense before merge. When `lychee` is installed, run
+`lychee --no-progress README.md CONTRIBUTING.md AGENTS.md`.
