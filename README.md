@@ -12,6 +12,15 @@ data, music, movies, or saves. *Breath of Fire* is a trademark of Capcom.
    extracted from the disc.
 3. Play.
 
+## Previews
+
+Browse before/after captures and UI previews in
+[bof3-previews](https://raulcorreia7.github.io/bof3-previews/):
+
+- [Modern Assets Wave 4](https://raulcorreia7.github.io/bof3-previews/?view=tracks&track=modern-assets)
+- [OpenBOF3 v1.4.1](https://raulcorreia7.github.io/bof3-previews/?view=tracks&track=openbof3-v141-production-hardening)
+- [Mods manager and live preview UI](https://raulcorreia7.github.io/bof3-previews/?view=tracks&track=mods-ui)
+
 ## Pick an edition
 
 | Edition      | What you get                                                                                          | Platforms                                                | Download                                                              |
@@ -59,6 +68,9 @@ Tools and Music Player ship for Linux x64, Windows x64 and macOS Apple Silicon.
 
 This repository is the downloads and links hub. Each project repository owns its binaries and
 release notes. Older binary releases here are kept as historical downloads.
+
+This is a links-only repository: no build, no lockfile, and no files outside the clone. Changed
+links and prose are reviewed before merge.
 
 ## Provenance
 
